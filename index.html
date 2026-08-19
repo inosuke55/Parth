@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ✨</title>
+i
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background particles -->                   
+    <div id="particles"></div>
+
+    <!-- Golden glow -->
+    <div class="gold-glow glow1"></div>
+    <div class="gold-glow glow2"></div>
+
+    <!-- Music -->
+    <audio id="birthdayMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn">
+        🎵 Music
+    </button>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                ✦ A SPECIAL DAY ✦
+            </p>
+
+            <h1>
+                HAPPY
+                <span>BIRTHDAY</span>
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <p class="typing">
+                <span id="typingText"></span>
+            </p>
+
+            <button class="luxury-btn" onclick="openSurprise()">
+                <span>OPEN YOUR SURPRISE</span>
+                ✨
+            </button>
+
+        </div>
+
+        <div class="scroll">
+            SCROLL DOWN
+            <div class="scroll-line"></div>
+        </div>
+
+    </section>
+
+
+    <!-- BIRTHDAY CARD -->
+    <section class="birthday-section">
+
+        <div class="section-title">
+            <span>✦</span>
+            TODAY IS YOUR DAY
+            <span>✦</span>
+        </div>
+
+        <div class="birthday-card">
+
+            <div class="card-glow"></div>
+
+            <div class="card-content">
+
+                <p class="gold-text">
+                    TO SOMEONE SPECIAL
+                </p>
+
+                <h2>
+                    Happy Birthday,
+                    <span id="personName">Beautiful Soul</span> ❤️
+                </h2>
+
+                <p>
+                    Tu sirf meri behen nahi, meri life ka ek bahut hi special part hai. 🫶
+Bachpan ki choti-choti fights se lekar aaj tak, tere saath bitaya har moment mere liye priceless hai. ❤️
+
+Kabhi-kabhi shayad main tujhe bata nahi pata, lekin tu mere liye bahut important hai. 🥹
+Zindagi chahe hume kitna bhi door le jaye, tu hamesha meri favourite person aur meri choti si duniya ka special part rahegi. 🌸
+
+Bas hamesha khush reh, apni smile kabhi mat khona aur jo bhi dream hai, use zaroor achieve karna. ✨
+Happy Birthday meri behna… I’m always with you. ❤️🫂
+                </p>
+
+                <div class="signature">
+                    With Love ✨
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO -->
+    <section class="photo-section">
+
+        <div class="section-title">
+            ✦
+            A BEAUTIFUL MEMORY
+            ✦
+        </div>
+
+        <div class="largephoto-frame">
+
+    <img src="D:\New folder (3)\image\death.jpeg" >
+
+    <div class="photo-overlay">
+        <span>FOREVER MEMORIES</span>
+    </div>
+                     
+    </section>
+
+
+    <!-- CAKE -->
+    <section class="cake-section">
+
+        <div class="section-title">
+            ✦
+            MAKE A WISH
+            ✦
+        </div>
+
+        <div class="cake-container">
+
+            <div class="cake">
+
+                <div class="candle candle1">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle candle2">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle candle3">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="cake-top"></div>
+
+                <div class="cake-layer layer3"></div>
+                <div class="cake-layer layer2"></div>
+                <div class="cake-layer layer1 "></div>
+
+            </div>
+
+        </div>
+
+        <p class="wish-text">
+            Close your eyes... Make a wish... ✨
+        </p>
+
+        <button class="wish-btn" onclick="makeWish()">
+            MAKE A WISH ✨
+        </button>
+
+    </section>
+
+
+    <!-- GIFT -->
+    <section class="gift-section">
+
+        <div class="section-title">
+            ✦
+            ONE MORE SURPRISE
+            ✦
+        </div>
+
+        <div class="gift" onclick="openGift()">
+
+            <div class="gift-lid"></div>
+
+            <div class="gift-box">
+                <div class="ribbon"></div>
+            </div>
+
+            <div class="gift-bow">
+                🎀
+            </div>
+
+        </div>
+
+        <p>
+            Tap the gift 🎁
+        </p>
+
+    </section>
+
+
+    <!-- FINAL MESSAGE -->
+    <section class="final-section">
+
+        <div class="stars">✦ ✧ ✦</div>
+
+        <h2>
+            Once Again...
+        </h2>
+
+        <h1>
+            HAPPY BIRTHDAY
+        </h1>
+
+        <p>
+            May this new chapter of your life be filled with
+            happiness, success, love and unforgettable memories.
+        </p>
+
+        <div class="heart">
+            ❤️
+        </div>
+
+        <div class="footer-line"></div>
+
+        <small>
+            Made with ❤️ & ✨
+        </small>
+
+    </section>
+
+
+    <!-- SURPRISE POPUP -->
+    <div id="surprise" class="popup">
+
+        <div class="popup-box">
+
+            <button class="close" onclick="closeSurprise()">×</button>
+
+            <div class="popup-icon">
+                🎉
+            </div>
+
+            <h2>
+                SURPRISE!
+            </h2>
+
+            <p>
+                You deserve all the happiness in the world.
+                Keep smiling, keep shining and keep being amazing! ❤️
+            </p>
+
+            <button class="luxury-btn" onclick="closeSurprise()">
+                THANK YOU ✨
+            </button>
+        </div>
+    </div>
+    <div class="video-box">
+    <video controls click and play loud-volume loop>
+        <source src="D:\tai lung\death.mp4" type="video/mp4">
+    </video>
+</div>
+</body>
+</html>
